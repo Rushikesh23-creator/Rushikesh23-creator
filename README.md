@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Rushikesh 👋
 
-<!--
-**Rushikesh23-creator/Rushikesh23-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Senior Software Engineer @ Optum
 
-Here are some ideas to get you started:
+I build scalable software with **Java, Python, React, and AWS**, and I'm exploring practical applications of **Generative AI**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+
+- **Languages:** Java, Python, JavaScript
+- **Frontend:** React
+- **Cloud:** AWS
+- **Focus Areas:** Backend engineering, full-stack development, cloud-native applications, GenAI
+
+## 🚀 What I Do
+
+- Design and build reliable, scalable applications
+- Develop APIs and backend services
+- Build modern, responsive web experiences
+- Explore AI-powered solutions for real-world problems
+
+## 📫 Connect
+
+- GitHub: [@Rushikesh23-creator](https://github.com/Rushikesh23-creator)
